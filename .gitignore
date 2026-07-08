@@ -1,0 +1,26 @@
+# 비밀키 — 절대 커밋 금지
+.env
+
+# 데이터 일체 (재현 스크립트로 재생성 가능 — 저장소는 원본 데이터를 재배포하지 않음)
+data/
+
+# 대회 공문서·제출물 (저장소 비공개 대상)
+*.pdf
+*.hwp
+docs/draft_plan.md
+docs/progress.md
+
+# 로컬 설정
+.claude/
+
+# 가상환경
+.venv/
+
+# Python 부산물
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS
+Thumbs.db
+Desktop.ini
