@@ -7,6 +7,7 @@ data/
 # 대회 공문서·제출물 (저장소 비공개 대상)
 *.pdf
 *.hwp
+*.hwpx
 docs/draft_plan.md
 docs/progress.md
 

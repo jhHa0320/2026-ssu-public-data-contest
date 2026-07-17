@@ -128,6 +128,10 @@ check("심야 전 구간 0곳 지역(74)", int((vals == 56).sum()), 74)
 full = [k for k, v in nz.items() if v == 56]
 check("전 구간 공백 지역 인구 합(4,672,260)", int(pops.loc[full].sum()), 4_672_260)
 check("그중 군 아닌 시·구(12)", sum(1 for _, r in full if not r.endswith("군")), 12)
+check("원거리형 62개 군 인구 합(2,686,460)",
+      int(pops.loc[[k for k in full if k[1].endswith("군")]].sum()), 2_686_460)
+check("도시형 12개 시·구 인구 합(1,985,800)",
+      int(pops.loc[[k for k in full if not k[1].endswith("군")]].sum()), 1_985_800)
 
 print("=== 이중 공백·입지 (산출 테이블 대조) ===")
 dg = pd.read_csv(TABLES_DIR / "double_gap_top.csv")
